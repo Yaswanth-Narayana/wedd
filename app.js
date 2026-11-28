@@ -68,9 +68,15 @@
   var first = (W.contacts || [])[0];
   $("#rsvpBtn").href = first ? "https://wa.me/" + first.phone + "?text=" + encodeURIComponent(W.rsvpText || "") : "#";
 
+  /* ---------- page illustrations ---------- */
+  $$("[data-bg]").forEach(function (img) {
+    var src = (W.backgrounds || {})[img.getAttribute("data-bg")];
+    if (src) img.src = src; else { img.hidden = true; img.closest(".page").classList.add("no-art"); }
+  });
+
   /* ---------- petal ring on the crest ---------- */
   var ring = $("#petal-ring"), NS = "http://www.w3.org/2000/svg";
-  for (var i = 0; i < 16; i++) {
+  for (var i = 0; ring && i < 16; i++) {
     var p = document.createElementNS(NS, "ellipse");
     p.setAttribute("cx", 120); p.setAttribute("cy", 30); p.setAttribute("rx", 5); p.setAttribute("ry", 11);
     p.setAttribute("fill", i % 2 ? "#eaa0b3" : "#e6c77a"); p.setAttribute("opacity", i % 2 ? .6 : .85);

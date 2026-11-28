@@ -3,7 +3,7 @@
 A mobile-first, single-page digital wedding invitation. It is a static site with no build step and no dependencies.
 
 - **Cover:** an ivory-and-blush card with a Ganesha emblem, tied with a rose-gold ribbon bow. Tap it to untie the bow; the card doors swing open and petals fall.
-- **Page 1:** "Shree Ganeshaya Namah", the Ganesha emblem in a rotating floral crest, the names, the date and the time.
+- **Page 1:** "Shree Ganeshaya Namah", a Ganesha emblem, the names, the date and the time, with an optional couple illustration (set `backgrounds.hero` in config.js).
 - **Page 2:** a "Save the date" panel, a live countdown, an **Add to calendar** (.ics) button, and the venue and family home with Map and Directions links.
 - **Page 3:** family blessings, contacts (WhatsApp / Call), **RSVP** via WhatsApp, and **Share**.
 - Full-screen pages that snap as you scroll, with nav dots and optional background music.

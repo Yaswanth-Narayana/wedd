@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dc9a"/><stop offset="1" stop-color="#c9a24a"/></linearGradient>
+    <linearGradient id="drape" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c9cf"/><stop offset="1" stop-color="#fbe9e5"/></linearGradient>
+    <radialGradient id="flower"><stop offset="0" stop-color="#f7b733"/><stop offset="1" stop-color="#e8892c"/></radialGradient>
+    <g id="str" fill="url(#flower)"><circle cx="0" cy="0" r="4"/><circle cx="0" cy="8" r="4"/><circle cx="0" cy="16" r="4"/><circle cx="0" cy="24" r="4"/><circle cx="0" cy="32" r="4"/><path d="M0 36 l-4 8 h8z" fill="#7fa36a"/></g>
+  </defs>
+  <!-- dome + kalash -->
+  <path d="M120 78 C130 30 270 30 280 78 Z" fill="url(#gold)" stroke="#a97c22" stroke-width="2"/>
+  <path d="M150 70 C160 45 240 45 250 70" fill="none" stroke="#fffaf2" stroke-width="2" opacity=".7"/>
+  <path d="M192 30 C192 22 208 22 208 30 L206 36 H194 Z" fill="url(#gold)" stroke="#a97c22" stroke-width="2"/>
+  <path d="M200 22 C196 16 198 10 200 6 C202 10 204 16 200 22Z" fill="#7fa36a"/>
+  <!-- canopy beam with scallops -->
+  <rect x="60" y="78" width="280" height="14" rx="3" fill="url(#gold)" stroke="#a97c22" stroke-width="2"/>
+  <path d="M60 92 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0 q10 12 20 0" fill="#fbe0d6" stroke="#a97c22" stroke-width="1.5"/>
+  <!-- marigold strings -->
+  <g fill="url(#flower)">
+    <use href="#str" x="110" y="104"/><use href="#str" x="150" y="104"/><use href="#str" x="200" y="104"/><use href="#str" x="250" y="104"/><use href="#str" x="290" y="104"/>
+  </g>
+  <!-- drapes -->
+  <path d="M66 92 C80 150 70 200 96 250 L72 250 C56 200 60 140 66 92Z" fill="url(#drape)" stroke="#e2a2ad" stroke-width="1.5"/>
+  <path d="M334 92 C320 150 330 200 304 250 L328 250 C344 200 340 140 334 92Z" fill="url(#drape)" stroke="#e2a2ad" stroke-width="1.5"/>
+  <!-- pillars -->
+  <g fill="url(#gold)" stroke="#a97c22" stroke-width="2">
+    <rect x="72" y="92" width="12" height="168"/><rect x="316" y="92" width="12" height="168"/>
+    <rect x="66" y="250" width="24" height="12" rx="2"/><rect x="310" y="250" width="24" height="12" rx="2"/>
+  </g>
+  <g stroke="#a97c22" stroke-width="1.2" fill="none">
+    <path d="M72 130 h12 M72 170 h12 M72 210 h12 M316 130 h12 M316 170 h12 M316 210 h12"/>
+  </g>
+  <!-- havan kund -->
+  <path d="M176 248 h48 l-6 14 h-36z" fill="url(#gold)" stroke="#a97c22" stroke-width="2"/>
+  <path d="M200 246 C190 236 196 226 200 216 C204 226 212 234 200 246Z" fill="#f7b733" stroke="#e8892c" stroke-width="1.5"/>
+  <path d="M200 244 C196 238 198 232 200 228 C202 232 205 238 200 244Z" fill="#fff3c4"/>
+  <!-- platform -->
+  <rect x="40" y="262" width="320" height="14" rx="3" fill="#fbe9e5" stroke="#c9a24a" stroke-width="2"/>
+  <rect x="24" y="276" width="352" height="14" rx="3" fill="#fdf0e3" stroke="#c9a24a" stroke-width="2"/>
+  <g fill="#c76b84" opacity=".55"><circle cx="80" cy="283" r="2.5"/><circle cx="140" cy="283" r="2.5"/><circle cx="200" cy="283" r="2.5"/><circle cx="260" cy="283" r="2.5"/><circle cx="320" cy="283" r="2.5"/></g>
+</svg>

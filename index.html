@@ -60,18 +60,12 @@
 
     <!-- 1 · HERO -->
     <section class="page" id="p-hero" data-title="Invitation">
-      <div class="zone">
+      <img class="bg bg-hero" data-bg="hero" alt="Illustration of the bride and groom">
+      <div class="zone hero-zone">
         <p class="shloka rv">॥ Shree Ganeshaya Namah ॥</p>
-        <div class="crest rv">
-          <svg viewBox="0 0 240 240">
-            <circle cx="120" cy="120" r="104" fill="none" stroke="#c9a24a" stroke-width="1.2"/>
-            <circle cx="120" cy="120" r="96" fill="none" stroke="#c9a24a" stroke-width=".6" stroke-dasharray="2 5"/>
-            <g class="spin"><g id="petal-ring"></g></g>
-          </svg>
-          <img class="ganesha" src="assets/ganesha.svg" alt="Lord Ganesha" width="100" height="100">
-        </div>
+        <img class="ganesha rv" src="assets/ganesha.svg" alt="Lord Ganesha" width="100" height="100">
         <p class="eyebrow rv" data-bind="tagline"></p>
-        <h2 class="names rv"><span data-bind="bride"></span><i>&amp;</i><span data-bind="groom"></span></h2>
+        <h2 class="names inline rv"><span data-bind="bride"></span><i>&amp;</i><span data-bind="groom"></span></h2>
         <p class="eyebrow wide rv" data-bind="inviteLine"></p>
         <div class="when rv">
           <span class="when-date" id="hDate"></span>
@@ -82,6 +76,7 @@
 
     <!-- 2 · DATE, COUNTDOWN, VENUES -->
     <section class="page" id="p-date" data-title="Celebration">
+      <img class="bg bg-date" data-bg="date" alt="">
       <div class="zone">
         <p class="eyebrow rv">Save the date</p>
         <div class="date-row rv">
@@ -121,7 +116,9 @@
 
     <!-- 3 · BLESSINGS, CONTACT, RSVP -->
     <section class="page" id="p-rsvp" data-title="Blessings & RSVP">
-      <div class="zone">
+      <img class="bg bg-top" data-bg="rsvpTop" alt="">
+      <img class="bg bg-bottom" data-bg="rsvpBottom" alt="">
+      <div class="zone rsvp-zone">
         <p class="sec-title rv">With the blessings of</p>
         <div class="cols rv">
           <article class="col fam"><p class="fam-head" id="bHead"></p><p class="fam-note" id="bNote"></p><p class="fam-names" id="bNames"></p></article>

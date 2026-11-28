@@ -36,6 +36,15 @@ window.WEDDING = {
     { name: "Groom’s side", person: "Suresh", phone: "910000000001" }
   ],
 
+  // Illustrations on each page. Swap in your own images (put them in assets/).
+  // Images with a transparent or white background look best. Leave "" to hide one.
+  backgrounds: {
+    hero: "",                        // couple illustration on the first page, e.g. "assets/couple.webp"
+    date: "assets/mandap.svg",       // faded mandap behind the date & venues
+    rsvpTop: "assets/toran.svg",     // marigold toran across the top of the last page
+    rsvpBottom: "assets/diyas.svg"   // diyas along the bottom of the last page
+  },
+
   // Optional background music. Put an mp3 in assets/ and set the path, e.g. "assets/music.mp3"
   music: "",
 
