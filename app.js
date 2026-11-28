@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  var W = window.WEDDING || {};
+  var W = window.INVITE || {};
   var $ = function (s) { return document.querySelector(s); };
   var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
@@ -29,7 +29,8 @@
     $$('[data-link="' + k + '.map"]').forEach(function (a) { a.href = o.mapsUrl || "#"; });
     $$('[data-link="' + k + '.dir"]').forEach(function (a) { a.href = mapsDir(o.mapsUrl, o.name + " " + (o.address || "")); });
   });
-  document.title = "Wedding of " + W.bride + " & " + W.groom;
+  var EVENT = W.eventTitle || "Engagement Ceremony";
+  document.title = EVENT + " · " + W.bride + " & " + W.groom;
 
   var start = new Date(W.start);
   var locale = undefined;
@@ -99,17 +100,17 @@
     var end = new Date(start.getTime() + (W.durationHours || 2) * 3600e3);
     var f = function (d) { return d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, ""); };
     var ics = [
-      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//wedding-invitation//EN", "BEGIN:VEVENT",
-      "UID:" + f(start) + "@wedding-invitation", "DTSTAMP:" + f(new Date()),
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//engagement-invitation//EN", "BEGIN:VEVENT",
+      "UID:" + f(start) + "@engagement-invitation", "DTSTAMP:" + f(new Date()),
       "DTSTART:" + f(start), "DTEND:" + f(end),
-      "SUMMARY:Wedding of " + W.bride + " & " + W.groom,
+      "SUMMARY:" + EVENT + " of " + W.bride + " & " + W.groom,
       "LOCATION:" + [W.venue && W.venue.name, W.venue && W.venue.address].filter(Boolean).join(", "),
       "DESCRIPTION:" + (location.href),
       "END:VEVENT", "END:VCALENDAR"
     ].join("\r\n");
     var a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
-    a.download = "wedding.ics"; document.body.appendChild(a); a.click(); a.remove();
+    a.download = "engagement.ics"; document.body.appendChild(a); a.click(); a.remove();
     toast("Calendar event downloaded");
   });
 

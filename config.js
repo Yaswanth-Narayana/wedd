@@ -1,12 +1,15 @@
 /* ============================================================
-   EDIT ONLY THIS FILE to change the wedding details.
+   EDIT ONLY THIS FILE to change the engagement details.
    Everything on the invitation is filled in from here.
    ============================================================ */
-window.WEDDING = {
+window.INVITE = {
   bride: "Ananya",
   groom: "Rohan",
+  // Shown on the cover and the first page
+  eventTitle: "Engagement Ceremony",
+  eventSubtitle: "Nischayathartham",       // or "Sagai", "Mangni", "Nichayam"… leave "" to hide
   tagline: "Together with their families",
-  inviteLine: "request the pleasure of your company at their wedding",
+  inviteLine: "request the pleasure of your presence and blessings at the",
 
   // Date & time in local time. Format: YYYY-MM-DDTHH:MM
   start: "2027-02-14T10:30",
@@ -18,7 +21,7 @@ window.WEDDING = {
   groomParents: { heading: "Groom’s family", note: "Son of", names: ["Mr. Suresh Nair", "Mrs. Priya Nair"] },
 
   venue: {
-    title: "The Wedding Venue",
+    title: "The Engagement Venue",
     name: "Lotus Convention Centre",
     address: "MG Road, Kochi",
     mapsUrl: "https://maps.google.com/?q=Kochi"
@@ -39,8 +42,8 @@ window.WEDDING = {
   // Illustrations on each page. Swap in your own images (put them in assets/).
   // Images with a transparent or white background look best. Leave "" to hide one.
   backgrounds: {
-    hero: "",                        // couple illustration on the first page, e.g. "assets/couple.webp"
-    date: "assets/mandap.svg",       // faded mandap behind the date & venues
+    hero: "assets/rings.svg",        // first page: engagement rings (or your couple illustration)
+    date: "assets/thali.svg",        // tamboolam thali behind the date & venues
     rsvpTop: "assets/toran.svg",     // marigold toran across the top of the last page
     rsvpBottom: "assets/diyas.svg"   // diyas along the bottom of the last page
   },
@@ -49,6 +52,6 @@ window.WEDDING = {
   music: "",
 
   // {url} is replaced with the page's live link
-  shareText: "You are warmly invited to the wedding of Ananya & Rohan 💐\nOpen your invitation: {url}",
-  rsvpText: "Hello! We are happy to confirm our presence at the wedding of Ananya & Rohan."
+  shareText: "You are warmly invited to the engagement of Ananya & Rohan 💍\nOpen your invitation: {url}",
+  rsvpText: "Hello! We are happy to confirm our presence at the engagement of Ananya & Rohan."
 };

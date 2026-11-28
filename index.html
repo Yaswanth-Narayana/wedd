@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Wedding Invitation</title>
-<meta name="description" content="You are warmly invited to our wedding celebration.">
+<title>Engagement Invitation</title>
+<meta name="description" content="You are warmly invited to our engagement ceremony.">
 <meta name="theme-color" content="#fbe9e5">
-<meta property="og:title" content="You’re invited to our wedding 💐">
+<meta property="og:title" content="You’re invited to our engagement 💍">
 <meta property="og:description" content="Tap to open your invitation.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="assets/ganesha.svg">
@@ -21,18 +21,20 @@
 <div class="fx" id="fx" aria-hidden="true"></div>
 
 <!-- ============ COVER: two card doors tied with a ribbon ============ -->
-<section class="cover" id="cover" aria-label="Wedding invitation card">
+<section class="cover" id="cover" aria-label="Engagement invitation card">
   <div class="card" id="card">
     <div class="door l"><div class="face">
       <img class="ganesha" src="assets/ganesha.svg" alt="" width="100" height="100">
       <p class="shloka">Shree Ganeshaya Namah</p>
-      <p class="eyebrow">You are invited</p>
+      <p class="eyebrow">You are invited to the</p>
+      <p class="event-title" data-bind="eventTitle"></p>
       <h1 class="cover-names"><span data-bind="bride"></span><i>&amp;</i><span data-bind="groom"></span></h1>
     </div></div>
     <div class="door r"><div class="face">
       <img class="ganesha" src="assets/ganesha.svg" alt="" width="100" height="100">
       <p class="shloka">Shree Ganeshaya Namah</p>
-      <p class="eyebrow">You are invited</p>
+      <p class="eyebrow">You are invited to the</p>
+      <p class="event-title" data-bind="eventTitle"></p>
       <h1 class="cover-names"><span data-bind="bride"></span><i>&amp;</i><span data-bind="groom"></span></h1>
     </div></div>
     <div class="ribbon" id="ribbon" aria-hidden="true"><i class="band h"></i></div>
@@ -60,13 +62,14 @@
 
     <!-- 1 · HERO -->
     <section class="page" id="p-hero" data-title="Invitation">
-      <img class="bg bg-hero" data-bg="hero" alt="Illustration of the bride and groom">
+      <img class="bg bg-hero" data-bg="hero" alt="Engagement rings on a flower-strewn plate">
       <div class="zone hero-zone">
         <p class="shloka rv">॥ Shree Ganeshaya Namah ॥</p>
         <img class="ganesha rv" src="assets/ganesha.svg" alt="Lord Ganesha" width="100" height="100">
         <p class="eyebrow rv" data-bind="tagline"></p>
         <h2 class="names inline rv"><span data-bind="bride"></span><i>&amp;</i><span data-bind="groom"></span></h2>
         <p class="eyebrow wide rv" data-bind="inviteLine"></p>
+        <p class="event-title rv"><span data-bind="eventTitle"></span><span class="event-sub" data-bind="eventSubtitle"></span></p>
         <div class="when rv">
           <span class="when-date" id="hDate"></span>
           <span class="small" data-bind="timeText"></span>
