@@ -1,0 +1,45 @@
+/* ============================================================
+   EDIT ONLY THIS FILE to change the wedding details.
+   Everything on the invitation is filled in from here.
+   ============================================================ */
+window.WEDDING = {
+  bride: "Ananya",
+  groom: "Rohan",
+  tagline: "Together with their families",
+  inviteLine: "request the pleasure of your company at their wedding",
+
+  // Date & time in local time. Format: YYYY-MM-DDTHH:MM
+  start: "2027-02-14T10:30",
+  durationHours: 2,
+  timeText: "10:30 AM onwards",
+
+  // The bride's details come first
+  brideParents: { heading: "Bride’s family", note: "Daughter of", names: ["Mr. Ravi Menon", "Mrs. Lakshmi Menon"] },
+  groomParents: { heading: "Groom’s family", note: "Son of", names: ["Mr. Suresh Nair", "Mrs. Priya Nair"] },
+
+  venue: {
+    title: "The Wedding Venue",
+    name: "Lotus Convention Centre",
+    address: "MG Road, Kochi",
+    mapsUrl: "https://maps.google.com/?q=Kochi"
+  },
+  house: {
+    title: "The Family Home",
+    name: "Our Home",
+    address: "Tap Map for directions",
+    mapsUrl: "https://maps.google.com/?q=Kochi"
+  },
+
+  // phone: digits with the country code, no + or spaces
+  contacts: [
+    { name: "Bride’s side", person: "Ravi", phone: "910000000000" },
+    { name: "Groom’s side", person: "Suresh", phone: "910000000001" }
+  ],
+
+  // Optional background music. Put an mp3 in assets/ and set the path, e.g. "assets/music.mp3"
+  music: "",
+
+  // {url} is replaced with the page's live link
+  shareText: "You are warmly invited to the wedding of Ananya & Rohan 💐\nOpen your invitation: {url}",
+  rsvpText: "Hello! We are happy to confirm our presence at the wedding of Ananya & Rohan."
+};
