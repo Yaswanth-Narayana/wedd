@@ -221,3 +221,5 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 /* page 1: portrait couple illustration */
 #p-hero .bg-hero{height:40%;bottom:2%;max-width:92%}
 #p-hero:not(.no-art) .hero-zone{inset:4% 10% 43%}
+/* page 1 couple: softened */
+#p-hero.active .bg-hero{opacity:.55}
