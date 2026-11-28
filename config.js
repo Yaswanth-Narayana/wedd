@@ -25,8 +25,10 @@ window.INVITE = {
 
   // phone: digits with the country code, no + or spaces. name: optional label above the person, e.g. "Bride’s side"
   contacts: [
-    { name: "", person: "Chandu", phone: "918333822628" },
-    { name: "", person: "Rambabu", phone: "916301888746" }
+    { name: "", person: "P Chandra Shekhar", phone: "918333822628" },
+    { name: "", person: "P Rambabu", phone: "916301888746" },
+    { name: "", person: "D Lakshmi Narayana", phone: "" },   // TODO: add number
+    { name: "", person: "P Yaswanth Narayana", phone: "" }   // TODO: add number
   ],
 
   // Illustrations on each page. Swap in your own images (put them in assets/).
