@@ -27,8 +27,8 @@ window.INVITE = {
   contacts: [
     { name: "", person: "P Chandra Shekhar", phone: "918333822628" },
     { name: "", person: "P Rambabu", phone: "916301888746" },
-    { name: "", person: "D Lakshmi Narayana", phone: "" },   // TODO: add number
-    { name: "", person: "P Yaswanth Narayana", phone: "" }   // TODO: add number
+    { name: "", person: "D Lakshmi Narayana", phone: "919705850999" },
+    { name: "", person: "P Yaswanth Narayana", phone: "917095673438" }
   ],
 
   // Illustrations on each page. Swap in your own images (put them in assets/).
