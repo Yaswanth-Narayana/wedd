@@ -132,7 +132,11 @@
     if (bgm.paused) { bgm.play(); snd.setAttribute("aria-pressed", "false"); snd.setAttribute("aria-label", "Mute music"); }
     else { bgm.pause(); snd.setAttribute("aria-pressed", "true"); snd.setAttribute("aria-label", "Play music"); }
   });
-  document.addEventListener("visibilitychange", function () { if (document.hidden && !bgm.paused) bgm.pause(); });
+  var resumeOnReturn = false;
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) { resumeOnReturn = !bgm.paused; if (resumeOnReturn) bgm.pause(); }
+    else if (resumeOnReturn) { bgm.play().catch(function () {}); }
+  });
 
   /* ---------- deck: pages, dots, cue ---------- */
   var deck = $("#deck"), pages = $$(".page"), dots = $("#dots"), cue = $("#cue");

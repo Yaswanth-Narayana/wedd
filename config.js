@@ -39,5 +39,5 @@ window.INVITE = {
   },
 
   // Optional background music. Put an mp3 in assets/ and set the path, e.g. "assets/music.mp3"
-  music: ""
+  music: "assets/music.mp3"
 };
