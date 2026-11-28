@@ -3,16 +3,16 @@
    Everything on the invitation is filled in from here.
    ============================================================ */
 window.INVITE = {
-  bride: "Ananya",
-  groom: "Rohan",
+  bride: "Laharika",
+  groom: "Kishore",
   // Shown on the cover and the first page
   eventTitle: "Engagement Ceremony",
-  eventSubtitle: "Nischayathartham",       // or "Sagai", "Mangni", "Nichayam"… leave "" to hide
+  eventSubtitle: "Nischitartham",          // or "Sagai", "Mangni", "Nischayathartham"… leave "" to hide
   tagline: "Together with their families",
   inviteLine: "request the pleasure of your presence and blessings at the",
 
   // Date & time in local time. Format: YYYY-MM-DDTHH:MM
-  start: "2027-02-14T10:30",
+  start: "2026-12-10T10:30",   // TODO: confirm the time
   durationHours: 2,
   timeText: "10:30 AM onwards",
 
@@ -22,9 +22,9 @@ window.INVITE = {
 
   venue: {
     title: "The Engagement Venue",
-    name: "Lotus Convention Centre",
-    address: "MG Road, Kochi",
-    mapsUrl: "https://maps.google.com/?q=Kochi"
+    name: "Koraganji Function Hall",
+    address: "Vijayawada, Andhra Pradesh",
+    mapsUrl: "https://maps.google.com/?q=Koraganji+Function+Hall+Vijayawada"
   },
   house: {
     title: "The Family Home",
@@ -52,6 +52,6 @@ window.INVITE = {
   music: "",
 
   // {url} is replaced with the page's live link
-  shareText: "You are warmly invited to the engagement of Ananya & Rohan 💍\nOpen your invitation: {url}",
-  rsvpText: "Hello! We are happy to confirm our presence at the engagement of Ananya & Rohan."
+  shareText: "You are warmly invited to the engagement of Laharika & Kishore 💍\nOpen your invitation: {url}",
+  rsvpText: "Hello! We are happy to confirm our presence at the engagement of Laharika & Kishore."
 };
