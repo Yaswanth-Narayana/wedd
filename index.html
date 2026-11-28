@@ -78,7 +78,7 @@
     </section>
 
     <!-- 2 · DATE, COUNTDOWN, VENUES -->
-    <section class="page" id="p-date" data-title="Celebration">
+    <section class="page" id="p-date" data-title="Venue & contact">
       <img class="bg bg-date" data-bg="date" alt="">
       <div class="zone">
         <p class="eyebrow rv">Save the date</p>
@@ -94,49 +94,22 @@
           <div><b id="cs">0</b><span>Secs</span></div>
         </div>
         <button class="btn ghost slim rv" id="addCal" type="button">📅 Add to calendar</button>
-        <div class="cols rule rv">
-          <article class="col">
-            <p class="card-k" data-bind="venue.title"></p>
-            <h3 data-bind="venue.name"></h3>
-            <p class="addr" data-bind="venue.address"></p>
-            <div class="row">
-              <a class="btn slim" data-link="venue.map" target="_blank" rel="noopener">📍 Map</a>
-              <a class="btn ghost slim" data-link="venue.dir" target="_blank" rel="noopener">Directions</a>
-            </div>
-          </article>
-          <article class="col">
-            <p class="card-k" data-bind="house.title"></p>
-            <h3 data-bind="house.name"></h3>
-            <p class="addr" data-bind="house.address"></p>
-            <div class="row">
-              <a class="btn slim" data-link="house.map" target="_blank" rel="noopener">📍 Map</a>
-              <a class="btn ghost slim" data-link="house.dir" target="_blank" rel="noopener">Directions</a>
-            </div>
-          </article>
+        <div class="venue-block rv">
+          <p class="card-k" data-bind="venue.title"></p>
+          <h3 data-bind="venue.name"></h3>
+          <p class="addr" data-bind="venue.address"></p>
+          <div class="row">
+            <a class="btn slim" data-link="venue.map" target="_blank" rel="noopener">📍 Map</a>
+            <a class="btn ghost slim" data-link="venue.dir" target="_blank" rel="noopener">Directions</a>
+          </div>
+        </div>
+        <div class="contact-block rv">
+          <p class="card-k">Get in touch</p>
+          <div class="cols" id="contacts"></div>
         </div>
       </div>
     </section>
 
-    <!-- 3 · BLESSINGS, CONTACT, RSVP -->
-    <section class="page" id="p-rsvp" data-title="Blessings & RSVP">
-      <img class="bg bg-top" data-bg="rsvpTop" alt="">
-      <img class="bg bg-bottom" data-bg="rsvpBottom" alt="">
-      <div class="zone rsvp-zone">
-        <p class="sec-title rv">With the blessings of</p>
-        <div class="cols rv">
-          <article class="col fam"><p class="fam-head" id="bHead"></p><p class="fam-note" id="bNote"></p><p class="fam-names" id="bNames"></p></article>
-          <article class="col fam"><p class="fam-head" id="gHead"></p><p class="fam-note" id="gNote"></p><p class="fam-names" id="gNames"></p></article>
-        </div>
-        <div class="orn rv"><i></i><b>♥</b><i></i></div>
-        <p class="eyebrow rv">Get in touch</p>
-        <div class="cols rv" id="contacts"></div>
-        <div class="row rsvp rv">
-          <a class="btn" id="rsvpBtn" target="_blank" rel="noopener">💬 RSVP</a>
-          <button class="btn ghost" id="shareBtn" type="button">↗ Share</button>
-        </div>
-        <p class="fin rv">We look forward to celebrating with you</p>
-      </div>
-    </section>
   </main>
 
   <nav class="dots" id="dots" aria-label="Pages"></nav>

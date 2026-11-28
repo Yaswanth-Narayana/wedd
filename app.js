@@ -24,7 +24,7 @@
     var v = get(el.getAttribute("data-bind"));
     if (v != null && v !== "") el.textContent = v; else if (el.closest(".col") && !el.textContent) el.hidden = true;
   });
-  ["venue", "house"].forEach(function (k) {
+  ["venue"].forEach(function (k) {
     var o = W[k] || {};
     $$('[data-link="' + k + '.map"]').forEach(function (a) { a.href = o.mapsUrl || "#"; });
     $$('[data-link="' + k + '.dir"]').forEach(function (a) { a.href = mapsDir(o.mapsUrl, o.name + " " + (o.address || "")); });
@@ -42,19 +42,6 @@
     $("#dYear").textContent = start.getFullYear();
   }
 
-  function fam(p, h, n, names) {
-    p = p || {};
-    $(h).textContent = p.heading || "";
-    $(n).textContent = p.note || "";
-    $(names).innerHTML = "";
-    (p.names || []).forEach(function (nm, i) {
-      if (i) $(names).appendChild(document.createElement("br"));
-      $(names).appendChild(document.createTextNode(nm));
-    });
-  }
-  fam(W.brideParents, "#bHead", "#bNote", "#bNames");
-  fam(W.groomParents, "#gHead", "#gNote", "#gNames");
-
   var wrap = $("#contacts");
   (W.contacts || []).forEach(function (c) {
     var a = document.createElement("article"); a.className = "col contact";
@@ -66,8 +53,6 @@
     wrap.appendChild(a);
   });
   if ((W.contacts || []).length === 1) wrap.style.gridTemplateColumns = "1fr";
-  var first = (W.contacts || [])[0];
-  $("#rsvpBtn").href = first ? "https://wa.me/" + first.phone + "?text=" + encodeURIComponent(W.rsvpText || "") : "#";
 
   /* ---------- page illustrations ---------- */
   $$("[data-bg]").forEach(function (img) {
@@ -112,16 +97,6 @@
     a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
     a.download = "engagement.ics"; document.body.appendChild(a); a.click(); a.remove();
     toast("Calendar event downloaded");
-  });
-
-  /* ---------- share ---------- */
-  $("#shareBtn").addEventListener("click", function () {
-    var url = location.href.split("#")[0];
-    var text = (W.shareText || "{url}").replace("{url}", url);
-    if (navigator.share) { navigator.share({ title: document.title, text: text }).catch(function () {}); return; }
-    (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject())
-      .then(function () { toast("Invitation link copied"); })
-      .catch(function () { window.open("https://wa.me/?text=" + encodeURIComponent(text), "_blank"); });
   });
 
   /* ---------- petals ---------- */
