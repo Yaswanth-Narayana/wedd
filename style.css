@@ -161,14 +161,15 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 /* page 2: venue + contacts */
 .venue-block{display:flex;flex-direction:column;align-items:center;gap:.25em;width:100%;border-top:1px solid var(--line);padding-top:.8em;margin-top:.1em}
 .contact-block{display:flex;flex-direction:column;align-items:center;gap:.45em;width:100%;border-top:1px solid var(--line);padding-top:.7em}
-.clist{display:flex;flex-direction:column;width:100%;max-width:21em}
-.clist .contact{display:flex;align-items:center;justify-content:space-between;gap:.8em;padding:.32em .2em;border-bottom:1px dashed #e2c98d99;min-height:2.5em}
+.clist{display:flex;flex-direction:column;width:100%;max-width:17.5em}
+.clist .contact{display:flex;align-items:center;justify-content:space-between;gap:.6em;padding:.18em .1em;border-bottom:1px dashed #e2c98d99;min-height:2.05em}
 .clist .contact:last-child{border-bottom:0}
-.clist .pn{font-size:1.02em;line-height:1.2;text-align:left;min-width:0}
-.clist .icons{margin:0;gap:.45em;flex:none}
+.clist .pn{font-size:.9em;line-height:1.2;text-align:left;min-width:0}
+.clist .icons{margin:0;gap:.35em;flex:none}
 .clist .icons[hidden]{display:none}
-.clist .ico{width:2em;height:2em}
-.clist .ico svg{width:1.05em;height:1.05em}
+.clist .ico{width:1.65em;height:1.65em}
+.clist .ico svg{width:.9em;height:.9em}
+.clist .ico.wa{box-shadow:0 2px 6px rgba(169,80,106,.22)}
 #p-date .zone{inset:5% 10% 17%;gap:.5em}
 #p-date .timer b{font-size:1.4em}
 #p-date .timer div{padding:.35em .2em .3em}
