@@ -32,7 +32,7 @@ window.INVITE = {
   // Illustrations on each page. Swap in your own images (put them in assets/).
   // Images with a transparent or white background look best. Leave "" to hide one.
   backgrounds: {
-    hero: "assets/rings.svg",        // first page: engagement rings (or your couple illustration)
+    hero: "assets/couple-ring.webp", // first page: the couple (or "assets/rings.svg" for the rings)
     date: "assets/thali.svg"         // tamboolam thali at the bottom of page 2
   },
 

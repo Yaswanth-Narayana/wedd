@@ -207,3 +207,6 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+/* page 1: portrait couple illustration */
+#p-hero .bg-hero{height:40%;bottom:2%;max-width:92%}
+#p-hero:not(.no-art) .hero-zone{inset:4% 10% 43%}

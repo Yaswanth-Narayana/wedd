@@ -3,7 +3,7 @@
 A mobile-first, single-page digital invitation for a Hindu engagement ceremony (Nischayathartham / Sagai). It is a static site with no build step and no dependencies.
 
 - **Cover:** an ivory-and-blush card with a Ganesha emblem, tied with a rose-gold ribbon bow. Tap it to untie the bow; the card doors swing open and petals fall.
-- **Page 1:** "Shree Ganeshaya Namah", a Ganesha emblem, the names, "Engagement Ceremony", the date and time, and an illustration of the exchanged rings.
+- **Page 1:** "Shree Ganeshaya Namah", a Ganesha emblem, the names, "Engagement Ceremony", the date and time, and a soft illustration of the couple exchanging rings (a rings illustration is also included).
 - **Page 2:** a "Save the date" panel, a live countdown, an **Add to calendar** (.ics) button, the venue with Map and Directions links, and contacts (WhatsApp / Call), with a tamboolam thali illustration.
 - Full-screen pages that snap as you scroll, with nav dots and optional background music.
 
