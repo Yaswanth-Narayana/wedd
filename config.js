@@ -23,10 +23,10 @@ window.INVITE = {
     mapsUrl: "https://maps.google.com/?q=Koraganji+Function+Hall+Vijayawada"
   },
 
-  // phone: digits with the country code, no + or spaces
+  // phone: digits with the country code, no + or spaces. name: optional label above the person, e.g. "Bride’s side"
   contacts: [
-    { name: "Bride’s side", person: "Ravi", phone: "910000000000" },
-    { name: "Groom’s side", person: "Suresh", phone: "910000000001" }
+    { name: "", person: "Chandu", phone: "918333822628" },
+    { name: "", person: "Rambabu", phone: "916301888746" }
   ],
 
   // Illustrations on each page. Swap in your own images (put them in assets/).
